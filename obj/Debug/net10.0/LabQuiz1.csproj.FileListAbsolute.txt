@@ -1,0 +1,4 @@
+C:\Users\Lenovo\source\repos\LabQuiz1\obj\Debug\net10.0\LabQuiz1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\LabQuiz1\obj\Debug\net10.0\LabQuiz1.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\LabQuiz1\obj\Debug\net10.0\LabQuiz1.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\LabQuiz1\obj\Debug\net10.0\LabQuiz1.csproj.CoreCompileInputs.cache
